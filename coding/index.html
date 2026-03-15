@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sunrise Hotel Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Sunrise Hotel Menu</h1>
+</header>
+
+<div class="buttons">
+    <button onclick="filterMenu('all')">All</button>
+    <button onclick="filterMenu('breakfast')">Breakfast</button>
+    <button onclick="filterMenu('lunch')">Lunch</button>
+    <button onclick="filterMenu('dinner')">Dinner</button>
+    <button onclick="filterMenu('drinks')">Drinks</button>
+</div>
+
+<input type="text" id="search" placeholder="Search food..." onkeyup="searchFood()">
+
+<div class="menu">
+
+    <div class="item breakfast">
+        <img src="Pancakes.jpg">
+        <h3>Pancakes</h3>
+        <p>Soft pancakes with syrup</p>
+        <button onclick="showPrice(this,'$5')">Show Price</button>
+    </div>
+
+    <div class="item breakfast">
+        <img src="omelette.jpg">
+        <h3>Omelette</h3>
+        <p>Egg omelette with vegetables</p>
+        <button onclick="showPrice(this,'$4')">Show Price</button>
+    </div>
+
+    <div class="item lunch">
+        <img src="Burger.jpg">
+        <h3>Burger</h3>
+        <p>Beef burger with fries</p>
+        <button onclick="showPrice(this,'$8')">Show Price</button>
+    </div>
+
+    <div class="item lunch">
+        <img src="Chicken Salad.jpg">
+        <h3>Chicken Salad</h3>
+        <p>Healthy chicken salad</p>
+        <button onclick="showPrice(this,'$7')">Show Price</button>
+    </div>
+
+    <div class="item dinner">
+        <img src="Steak.jpg">
+        <h3>Steak</h3>
+        <p>Grilled steak with sauce</p>
+        <button onclick="showPrice(this,'$15')">Show Price</button>
+    </div>
+
+    <div class="item dinner">
+        <img src="Spaghettii.jpg">
+        <h3>Spaghetti</h3>
+        <p>Pasta with tomato sauce</p>
+        <button onclick="showPrice(this,'$10')">Show Price</button>
+    </div>
+
+    <div class="item drinks">
+        <img src="juice.jpg">
+        <h3>Fresh Juice</h3>
+        <p>Orange fruit juice</p>
+        <button onclick="showPrice(this,'$3')">Show Price</button>
+    </div>
+
+    <div class="item drinks">
+        <img src="Coffee.jpg">
+        <h3>Coffee</h3>
+        <p>Hot black coffee</p>
+        <button onclick="showPrice(this,'$2')">Show Price</button>
+    </div>
+
+</div>
+
+<script src="java.js"></script>
+
+</body>
+</html>
